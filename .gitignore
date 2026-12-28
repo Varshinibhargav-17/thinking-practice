@@ -1,0 +1,9 @@
+﻿# Only the reviewed prototype files are included by default.
+# New files and directories (including databases, caches, temporary files and
+# local personal data) stay ignored until deliberately added to this list.
+/*
+!/.gitignore
+!/README.md
+!/app.py
+!/style.css
+!/test_app.py
